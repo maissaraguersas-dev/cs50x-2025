@@ -1,0 +1,28 @@
+{% extends "layout.html" %}
+{% block body %}
+<h1>Statistics</h1>
+<p>{{ total_minutes }} minutes invested. Most-practised language:
+   <strong>{{ top_language or 'none yet' }}</strong>.</p>
+<table>
+  <thead><tr><th>Week</th><th>Problems</th><th>Solved</th><th>Minutes</th><th>Avg difficulty</th></tr></thead>
+  <tbody>
+  {% for r in per_week %}
+    <tr>
+      <td>{{ r.week }}</td><td>{{ r.count }}</td><td>{{ r.solved }}</td>
+      <td>{{ r.minutes }}</td><td>{{ r.avg_difficulty }}</td>
+    </tr>
+  {% else %}
+    <tr><td colspan="5">No problems logged yet.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+<h2>Minutes by language</h2>
+<table>
+  <thead><tr><th>Language</th><th>Minutes</th></tr></thead>
+  <tbody>
+  {% for lang, mins in by_language.items() %}
+    <tr><td>{{ lang }}</td><td>{{ mins }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

@@ -1,0 +1,8 @@
+{% extends "layout.html" %}
+{% block body %}
+<h1>Quote</h1>
+<form action="/quote" method="post">
+  <input name="symbol" placeholder="Symbol (e.g. NFLX)" required>
+  <button type="submit">Get Quote</button>
+</form>
+{% endblock %}

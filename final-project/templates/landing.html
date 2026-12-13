@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+{% block body %}
+<section class="hero">
+  <h1>Track every CS50x problem you solve.</h1>
+  <p>Companion is a practice log for CS50x 2025 students: record each problem
+     (week, language, minutes, difficulty), mark it solved, and watch your
+     per-week statistics grow. Built with Flask + SQLite for the final project.</p>
+  <div class="cta-row">
+    <a class="cta" href="{{ url_for('register') }}">Create an account</a>
+    <a class="cta ghost" href="{{ url_for('login') }}">Log in</a>
+  </div>
+  <p class="demo">Demo account: <code>demo / demo1234</code></p>
+</section>
+{% endblock %}

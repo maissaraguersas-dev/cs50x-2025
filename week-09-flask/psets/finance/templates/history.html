@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+{% block body %}
+<h1>History</h1>
+<table>
+  <thead><tr><th>Symbol</th><th>Shares</th><th>Price</th><th>Type</th><th>When</th></tr></thead>
+  <tbody>
+  {% for r in rows %}
+    <tr><td>{{ r.symbol }}</td><td>{{ r.shares }}</td><td>{{ r.price }}</td>
+        <td>{{ r.method }}</td><td>{{ r.timestamp }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

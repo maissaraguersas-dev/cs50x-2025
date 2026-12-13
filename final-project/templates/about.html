@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+{% block body %}
+<h1>About Companion</h1>
+<p>Companion is my CS50x 2025 final project: a practice-problem tracker built
+   with Flask, SQLite, and Jinja templates. Every database access is
+   parameterized; passwords are stored as salted hashes. The statistics page
+   aggregates practice time per week and per language.</p>
+<p>Features beyond the Week 9 baseline: multi-user accounts, per-problem
+   difficulty ratings, a details page per problem, aggregate statistics, and
+   server-side validation on every form.</p>
+{% endblock %}

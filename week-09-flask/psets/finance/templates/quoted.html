@@ -1,0 +1,6 @@
+{% extends "layout.html" %}
+{% block body %}
+<h1>{{ quote.symbol }}</h1>
+<p>A share of <strong>{{ quote.name }}</strong> costs <strong>{{ quote.price }}</strong>.</p>
+<a href="/quote">Another quote</a>
+{% endblock %}

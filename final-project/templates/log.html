@@ -1,0 +1,37 @@
+{% extends "layout.html" %}
+{% block body %}
+<h1>Log a practice problem</h1>
+<form method="post" class="log-form" novalidate>
+  <label for="title">Title</label>
+  <input id="title" name="title" required maxlength="120"
+         value="{{ form.get('title', '') }}">
+
+  <label for="week">Week</label>
+  <select id="week" name="week">
+    {% for wk in weeks %}
+      <option value="{{ wk }}" {{ 'selected' if form.get('week') == wk }}>{{ wk }}</option>
+    {% endfor %}
+  </select>
+
+  <label for="language">Language</label>
+  <input id="language" name="language" required maxlength="40"
+         value="{{ form.get('language', '') }}">
+
+  <label for="minutes">Minutes</label>
+  <input id="minutes" name="minutes" required inputmode="numeric"
+         value="{{ form.get('minutes', '') }}">
+
+  <label for="difficulty">Difficulty (1-5)</label>
+  <input id="difficulty" name="difficulty" type="range" min="1" max="5"
+         value="{{ form.get('difficulty', '3') }}">
+
+  <label for="notes">Notes</label>
+  <textarea id="notes" name="notes" rows="3" maxlength="500">{{ form.get('notes', '') }}</textarea>
+
+  <label class="check">
+    <input type="checkbox" name="solved" {{ 'checked' if form.get('solved') }}>
+    Solved
+  </label>
+  <button type="submit">Save</button>
+</form>
+{% endblock %}

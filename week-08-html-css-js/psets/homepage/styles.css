@@ -1,0 +1,52 @@
+/* Homepage styles — Messara Guersas (CS50x 2025 pset 8) */
+:root {
+    --crimson: #a51c30; --ink: #1f2430; --paper: #fdfbf7; --line: #e7e0d5;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+}
+nav {
+    display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center;
+    justify-content: space-between;
+    padding: .8rem 1rem;
+    background: var(--crimson);
+}
+nav a { color: #fff; text-decoration: none; font-weight: bold; }
+nav a:hover { text-decoration: underline; }
+nav .brand { font-size: 1.15rem; letter-spacing: .04em; }
+nav .links { display: flex; gap: 1rem; flex-wrap: wrap; }
+main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+h1 { color: var(--crimson); }
+.hero p { font-size: 1.15rem; }
+.cta {
+    display: inline-block; margin: .5rem 0 1rem; padding: .6rem 1.1rem;
+    background: var(--crimson); color: #fff; border-radius: 6px; text-decoration: none;
+}
+.cta:hover { background: #7d1526; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid var(--line); padding: .5rem .6rem; text-align: left; }
+th { background: #f3efe7; }
+form { display: grid; gap: .35rem; max-width: 30rem; margin: 1rem 0; }
+form label { font-weight: bold; margin-top: .6rem; }
+form input, form textarea {
+    padding: .5rem; border: 1px solid var(--line); border-radius: 6px; width: 100%;
+    font: inherit;
+}
+form .hint { margin: 0 0 .4rem; color: var(--crimson); font-size: .92rem; }
+form button {
+    margin-top: .8rem; justify-self: start; padding: .6rem 1.2rem;
+    background: var(--crimson); color: #fff; border: none; border-radius: 6px;
+    font-size: 1rem; cursor: pointer;
+}
+form button:hover { background: #7d1526; }
+#form-success { color: #1a7a2e; font-weight: bold; }
+footer {
+    border-top: 1px solid var(--line); text-align: center;
+    padding: 1rem; color: #6b6459; font-size: .9rem;
+}
+@media (max-width: 560px) { nav { flex-direction: column; align-items: flex-start; } }

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trivia — CS50x 2025</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Trivia</h1>
+
+        <!-- Multiple choice -->
+        <section class="question" data-answer="b">
+            <h2>Question 1</h2>
+            <p>Which language did CS50's first week teach in 2025?</p>
+            <label><input type="radio" name="q1" value="a"> Python</label>
+            <label><input type="radio" name="q1" value="b"> C</label>
+            <label><input type="radio" name="q1" value="c"> Scratch</label>
+            <label><input type="radio" name="q1" value="d"> SQL</label>
+            <p class="feedback" hidden></p>
+        </section>
+
+        <!-- Free response -->
+        <section class="question" data-answer="David J. Malan">
+            <h2>Question 2</h2>
+            <p>Who teaches CS50 at Harvard? (full name)</p>
+            <input type="text" name="q2" aria-label="Answer for question 2">
+            <p class="feedback" hidden></p>
+        </section>
+
+        <!-- True / false -->
+        <section class="question" data-answer="true">
+            <h2>Question 3</h2>
+            <p>HTML stands for HyperText Markup Language.</p>
+            <label><input type="radio" name="q3" value="true"> True</label>
+            <label><input type="radio" name="q3" value="false"> False</label>
+            <p class="feedback" hidden></p>
+        </section>
+
+        <button type="button" id="check">Check Answers</button>
+        <p id="score" aria-live="polite"></p>
+    </main>
+    <script src="trivia.js"></script>
+</body>
+</html>

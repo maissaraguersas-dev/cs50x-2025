@@ -1,0 +1,83 @@
+== Week 1: /home/z/my-project/cs50x-2025-messara-guersas/week-01-c ==
+  ok   lab hello: Mario
+  ok   lab hello: Peach
+  ok   lab hello: Bowser
+  ok   pset hello world
+  ok   mario-less h8 top row
+  ok   mario-less re-prompts bad heights
+  ok   mario-more row1 shape
+  ok   mario-more row5 shape
+  ok   cash 41c -> 4
+  ok   cash 1c -> 1
+  ok   cash 15c -> 2
+  ok   cash 160c -> 7
+  ok   cash 2300c -> 92
+  ok   cash invalid re-prompts (foo/-1 then 41)
+  ok   credit AMEX
+  ok   credit AMEX 2
+  ok   credit MC
+  ok   credit MC 2
+  ok   credit VISA
+  ok   credit VISA 2
+  ok   credit invalid
+  ok   credit luhn-fail 16-digit
+  ok   credit 10-digit
+  ok   credit non-numeric re-prompt
+  ok   valgrind cash clean
+  ok   valgrind credit clean
+  ok   valgrind hello clean
+  ok   valgrind hello clean
+  ok   valgrind mario-more clean
+  ok   valgrind mario-less clean
+== Week 2: /home/z/my-project/cs50x-2025-messara-guersas/week-02-arrays ==
+  ok   scrabble case-insensitive tie
+  ok   scrabble punctuation tie
+  ok   scrabble Question tie
+  ok   scrabble drawing/illustration tie
+  ok   scrabble hai beats Oh,
+  ok   scrabble COMPUTER beats science
+  ok   scrabble pig beats dog
+  ok   scrabble Skating beats figure
+  ok   readability Gatsby -> Grade 7
+  ok   readability Hamlet -> Grade 9
+  ok   readability Alice -> Grade 8
+  ok   readability Seuss -> Grade 2
+  ok   readability before grade 1
+  ok   readability exclamation -> Grade 3
+  ok   readability Harry Potter -> Grade 5
+  ok   readability 1984 -> Grade 10
+  ok   readability academic -> Grade 16+
+  ok   caesar no-arg exit 1
+  ok   caesar non-numeric exit 1
+  ok   caesar too many args exit 1
+  ok   caesar a->b k1
+  ok   caesar barfoo k23
+  ok   caesar BARFOO k3
+  ok   caesar BaRFoo k4
+  ok   caesar barfoo k65
+  ok   caesar punctuation k12
+  ok   substitution no-arg exit 1
+  ok   substitution short key exit 1
+  ok   substitution dup key exit 1
+  ok   substitution A->Z
+  ok   substitution a->z
+  ok   substitution ABC->NJQ
+  ok   valgrind scrabble clean
+  ok   valgrind readability clean
+  ok   valgrind caesar clean
+  ok   valgrind substitution clean
+== Week 3: /home/z/my-project/cs50x-2025-messara-guersas/week-03-algorithms ==
+  ok   plurality majority Alice
+  ok   plurality tie prints both
+  ok   plurality invalid vote
+  ok   plurality usage exit 1
+  ok   runoff majority after elimination
+  ok   runoff produces winner(s)
+  ok   runoff usage exit 1
+  ok   tideman Alice wins
+  ok   tideman 9-voter Alice wins (verified vs independent impl)
+  ok   tideman Charlie wins
+  ok   tideman usage exit 1
+  ok   valgrind plurality clean
+  ok   valgrind runoff clean
+  ok   valgrind tideman clean

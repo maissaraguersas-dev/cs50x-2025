@@ -1,0 +1,9 @@
+{% extends "layout.html" %}
+{% block body %}
+<h1>Buy</h1>
+<form action="/buy" method="post">
+  <input name="symbol" placeholder="Symbol" required>
+  <input name="shares" placeholder="Shares" inputmode="numeric" required>
+  <button type="submit">Buy</button>
+</form>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+{% block body %}
+<h1>{{ p.title }}</h1>
+<table class="detail">
+  <tr><th>Week</th><td>{{ p.week }}</td></tr>
+  <tr><th>Language</th><td>{{ p.language }}</td></tr>
+  <tr><th>Minutes</th><td>{{ p.minutes }}</td></tr>
+  <tr><th>Difficulty</th><td>{{ p.difficulty }}/5</td></tr>
+  <tr><th>Status</th><td>{{ 'Solved' if p.solved else 'Not solved yet' }}</td></tr>
+  {% if p.notes %}<tr><th>Notes</th><td>{{ p.notes }}</td></tr>{% endif %}
+</table>
+<p><a class="btn" href="{{ url_for('index') }}">Back to log</a></p>
+{% endblock %}

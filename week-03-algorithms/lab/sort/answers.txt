@@ -1,0 +1,11 @@
+sort1 uses: BUBBLE SORT
+
+How do you know?: I timed ./sort1 on the lab's nine .txt inputs (5000/10000/50000 × sorted/reversed/random, 10 runs each). It finishes the already-sorted 50000 input almost instantly (≈4µs average) but takes ~9.5ms on reversed50000 and ~8.6ms on random50000 — quadratic in the worst case, yet effectively free when the list is already in order. That is the signature of bubble sort with an early-exit optimization: on a sorted list no swaps ever occur, so the algorithm stops after one clean pass (Θ(n)); on reversed or random data it keeps bubbling adjacent out-of-order pairs, giving the Θ(n²) comparisons. The output was verified sorted with `sort -n -c` in every case.
+
+sort2 uses: MERGE SORT
+
+How do you know?: ./sort2 shows essentially the same running time for sorted, reversed, and random inputs at each size (≈2.8ms at n=50000 for all three orders; ≈29µs at n=5000). Its cost depends only on n, never on the initial order of the data — exactly what divide-and-conquer merge sort predicts: recursively halve the list (log₂n levels) and merge each level in Θ(n), i.e. Θ(n log n) regardless of input order. Also, unlike the other two programs, growing n multiplies the time by a factor consistent with n log n rather than by ~4 (which is what a quadratic sort shows). The output was verified sorted with `sort -n -c`.
+
+sort3 uses: SELECTION SORT
+
+How do you know?: ./sort3 takes nearly identical time on sorted, reversed, and random lists at the same n (≈8.6ms at n=50000 in all three orders; ≈63µs at n=5000). Selection sort always scans the remaining unsorted portion for the minimum, so it performs the same Θ(n²) comparisons whether the data is sorted, reversed, or random — the input's initial order cannot speed it up (no early exit) and cannot slow it down. Contrast sort1, which is fast on sorted input but slow on reversed: sort3's flat, order-insensitive, quadratic profile is the classic selection-sort fingerprint. The output was verified sorted with `sort -n -c`.

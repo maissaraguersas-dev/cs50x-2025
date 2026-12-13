@@ -1,0 +1,24 @@
+{% extends "layout.html" %}
+
+{% block body %}
+<h1>Birthdays</h1>
+{% for message in get_flashed_messages() %}
+  <p class="flash">{{ message }}</p>
+{% endfor %}
+<table>
+  <thead><tr><th>Name</th><th>Birthday</th></tr></thead>
+  <tbody>
+  {% for b in birthdays %}
+    <tr><td>{{ b.name }}</td><td>{{ b.month }}/{{ b.day }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+
+<h2>Add a birthday</h2>
+<form action="/" method="post">
+  <input name="name" placeholder="Name" required>
+  <input name="month" placeholder="Month (1-12)" inputmode="numeric" required>
+  <input name="day" placeholder="Day (1-31)" inputmode="numeric" required>
+  <button type="submit">Add</button>
+</form>
+{% endblock %}

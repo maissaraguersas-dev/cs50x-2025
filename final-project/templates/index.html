@@ -1,0 +1,40 @@
+{% extends "layout.html" %}
+{% block body %}
+<h1>{{ user.username }}'s practice log</h1>
+<p class="stats-line">
+  {{ stats.total }} problems - {{ stats.solved }} solved - {{ stats.hours }}h invested.
+  <a class="btn" href="{{ url_for('log_problem') }}">+ Log a problem</a>
+</p>
+{% for wk in weeks %}
+  {% set items = by_week.get(wk) %}
+  {% if items %}
+  <section class="week">
+    <h2>Week {{ wk }}</h2>
+    <ul>
+      {% for p in items %}
+      <li class="problem {{ 'done' if p.solved else 'todo' }}">
+        <div>
+          <a href="{{ url_for('problem_detail', pid=p.id) }}">{{ p.title }}</a>
+          <span class="tag">{{ p.language }}</span>
+          <span class="tag">{{ p.minutes }}m</span>
+          <span class="tag">diff {{ p.difficulty }}/5</span>
+        </div>
+        <div class="actions">
+          <form method="post" action="{{ url_for('toggle_solved', pid=p.id) }}">
+            <button type="submit">{{ 'Unsolve' if p.solved else 'Mark solved' }}</button>
+          </form>
+          <form method="post" action="{{ url_for('delete_problem', pid=p.id) }}"
+                class="confirm-delete">
+            <button type="submit" class="danger">Delete</button>
+          </form>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+{% endfor %}
+{% if not stats.total %}
+  <p>Nothing logged yet - start with <a href="{{ url_for('log_problem') }}">the log form</a>.</p>
+{% endif %}
+{% endblock %}
