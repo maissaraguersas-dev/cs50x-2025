@@ -13,7 +13,7 @@ Course: CS50x 2025 (Harvard University / edX) — archive assembled by Messara G
 ![SQL](https://img.shields.io/badge/SQL-1.4%25-003B57?logo=sqlite)
 ![HTML](https://img.shields.io/badge/HTML-0.9%25-E34F26?logo=html5)
 ![License](https://img.shields.io/badge/license-MIT-blue)
-![Last commit](https://img.shields.io/github/last-commit/messara-guersas/cs50x-2025-messara-guersas)
+![Last commit](https://img.shields.io/github/last-commit/maissaraguersas-dev/cs50x-2025)
 
 > The language badges are approximate shares of this archive by file type.
 
